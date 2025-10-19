@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "360516230409",
+    "project_id": "sabormundo",
+    "storage_bucket": "sabormundo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:360516230409:android:3f4576977fee3e2abe47d8",
+        "android_client_info": {
+          "package_name": "com.example.sabormundo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTBGYMtDXj3e6h-_sLthQJiG_zxNdYU2I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
